@@ -24,6 +24,7 @@
 #show text.where(fill: rgb("#343a40")): set text(fill: rgb("#eaeaea"))
 #show text.where(fill: rgb("#212529")): set text(fill: rgb("#eaeaea"))
 #show text.where(fill: rgb("#999999")): set text(fill: rgb("#9ca3af"))
+#show text.where(fill: white): set text(fill: rgb("#121212"))
 #show line: set line(stroke: 0.9pt + rgb("#3f3f46"))
 
 #show: cv.with(
