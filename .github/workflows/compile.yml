@@ -17,6 +17,8 @@ jobs:
         run: |
           typst compile cv.typ cv_en.pdf
           typst compile cv.typ cv_fr.pdf --input language=fr
+          typst compile cv_en_dark.typ cv_en_dark.pdf --input web=false
+          typst compile cv_fr_dark.typ cv_fr_dark.pdf --input web=false
 
       - name: Compile cover letter (English)
         run: typst compile letter.typ letter_en.pdf

@@ -37,7 +37,7 @@ the footer, like the light versions:
 
 ```bash
 typst compile cv_fr_dark.typ cv_fr_dark.pdf --input web=false
-typst compile cv_en_dark.typ cv_dark.pdf --input web=false
+typst compile cv_en_dark.typ cv_en_dark.pdf --input web=false
 ```
 
 Omit `--input web=false` for the footerless web rendering. `modules_*_dark/`
