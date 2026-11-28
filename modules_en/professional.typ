@@ -5,10 +5,20 @@
 #cv-section("Professional Experience")
 
 #cv-entry(
-  title: [PhD Student in Computer Science],
+  title: [Blockchain & AI Consultant],
+  society: [Temeritati],
+  date: [Sept. 2026 - Present],
+  location: [Paris],
+  description: list(
+    [Assignment at Banque de France on blockchain and CBDC topics],
+  ),
+)
+
+#cv-entry(
+  title: [PhD in Computer Science],
   society: [Sorbonne Université, LIP6],
   logo: image("../assets/logos/LogoLIP6.png"),
-  date: [Feb. 2023 - Present],
+  date: [Feb. 2023 - Sept. 2026],
   location: [Paris],
   description: list(
     [Scientific research: State of the art on federated learning, 5 papers published in international conferences, 2 papers in a French conference, 1 paper submitted to a journal, creation of 4 algorithms (Elevator, HEAL, Lift, FLAIR), mathematical modeling completed and implementation on peer-to-peer networks, participation in summer/winter schools and thematic days],

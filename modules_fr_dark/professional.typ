@@ -5,10 +5,20 @@
 #cv-section("Expérience Professionnelle")
 
 #cv-entry(
-  title: [Doctorant en Informatique],
+  title: [Consultant Blockchain & IA],
+  society: [Temeritati],
+  date: [Sept. 2026 - Présent],
+  location: [Paris],
+  description: list(
+    [Mission à la Banque de France sur les sujets blockchain et MNBC],
+  ),
+)
+
+#cv-entry(
+  title: [Docteur en Informatique],
   society: [Sorbonne Université, LIP6],
   logo: image("../assets/logos/dark/LogoLIP6.png"),
-  date: [Fév. 2023 - Présent],
+  date: [Fév. 2023 - Sept. 2026],
   location: [Paris],
   description: list(
     [Recherche scientifique : État de l'art sur l'apprentissage fédéré, 5 articles publiés dans des conférences internationales, 2 articles dans une conférence française, 1 article soumis à un journal, création de 4 algorithmes (Elevator, HEAL, Lift, FLAIR), modélisation mathématique réalisée et implémentation sur réseaux pair-à-pair, participation à des écoles d'été, d'hiver et journées thématiques],

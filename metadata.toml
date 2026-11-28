@@ -115,12 +115,12 @@ language = "en"
 # Each section must contain header_quote, cv_footer, and letter_footer
 [lang.en]
     # Italic tagline displayed below your name and contact info
-    header_quote = "PhD Student in Artificial Intelligence & Computer Engineer"
+    header_quote = "PhD in Artificial Intelligence & Computer Engineer"
     cv_footer = "Curriculum vitae"
     letter_footer = "Cover letter"
 
 [lang.fr]
-    header_quote = "Doctorant en Intelligence Artificielle & Ingénieur en Informatique"
+    header_quote = "Docteur en Intelligence Artificielle & Ingénieur en Informatique"
     cv_footer = "Résumé"
     letter_footer = "Lettre de motivation"
 
