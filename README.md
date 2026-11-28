@@ -32,15 +32,17 @@ assets/             # Photo, logos, publications.bib
 ## Dark web variants
 
 The site also renders a dark-theme version of the CV (black background, light
-text, pink accent, light logos in `assets/logos/dark/`):
+text, pink accent, light logos in `assets/logos/dark/`). Standalone PDFs keep
+the footer, like the light versions:
 
 ```bash
-typst compile cv_fr_dark.typ cv_fr_dark.pdf
-typst compile cv_en_dark.typ cv_en_dark.pdf
+typst compile cv_fr_dark.typ cv_fr_dark.pdf --input web=false
+typst compile cv_en_dark.typ cv_dark.pdf --input web=false
 ```
 
-`modules_*_dark/` mirror `modules_*` with the logo paths pointing to the dark
-assets; keep them in sync when editing the modules.
+Omit `--input web=false` for the footerless web rendering. `modules_*_dark/`
+mirror `modules_*` with the logo paths pointing to the dark assets; keep them
+in sync when editing the modules.
 
 ## License
 

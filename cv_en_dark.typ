@@ -1,12 +1,13 @@
 // Dark theme variant of the CV for the website (no page footer, pink accent).
 #import "@preview/brilliant-cv:3.3.0": cv
 
+#let web = sys.inputs.at("web", default: "true") != "false"
 #let metadata = toml("./metadata.toml") + (language: "en")
 #let metadata = metadata + (layout: metadata.layout + (awesome_color: "#f472b6"))
 #let footer = metadata.layout.at("footer", default: (:))
 #let metadata = metadata + (
   layout: metadata.layout + (
-    footer: footer + (display_footer: false),
+    footer: footer + (display_footer: not web),
   ),
 )
 
