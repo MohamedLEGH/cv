@@ -7,6 +7,18 @@ My CV, built with [Typst](https://typst.app/) and the [brilliant-CV](https://git
 - 🇬🇧 [cv.pdf](cv.pdf) — English version
 - 🇫🇷 [cv_fr.pdf](cv_fr.pdf) — French version
 
+
+## Reproducible compilation (Guix)
+
+`manifest.scm` pins Typst and the fonts used by the CV:
+
+```bash
+guix shell -m manifest.scm -- typst compile cv.typ cv.pdf
+guix shell -m manifest.scm -- typst compile cv.typ cv_fr.pdf --input language=fr
+guix shell -m manifest.scm -- typst compile cv_en_dark.typ cv_en_dark.pdf --input web=false
+guix shell -m manifest.scm -- typst compile cv_fr_dark.typ cv_fr_dark.pdf --input web=false
+```
+
 ## Compilation
 
 Prerequisite: [Typst](https://github.com/typst/typst) installed.
